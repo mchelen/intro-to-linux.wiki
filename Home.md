@@ -1,7 +1,7 @@
 
-```man date```
-```date %F```
-```date: invalid date ‘%F’```
+`man date`
+`date %F`
+`date: invalid date ‘%F’`
 (doesn't work)
 
     date +%F
