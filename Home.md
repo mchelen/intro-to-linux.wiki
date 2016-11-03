@@ -64,13 +64,26 @@ read more:
 
 
 ### Common Commands ###
+#### echo
+Prints to screen
 ```
-cat
+echo "hello world"
 ```
-Shows the content of a file on screen
+> hello world
+
+#### >
 ```
-cat filename
+echo "hello world" > testfile
 ```
+Redirects output to file
+
+
+#### cat
+Displays content of a file
+```
+cat testfile
+```
+> hello world
 
 ```
 grep
