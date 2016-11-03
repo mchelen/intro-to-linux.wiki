@@ -95,3 +95,18 @@ grep "blah" testfile
 grep "hello" testfile
 ```
 > **hello** world
+
+
+### Pipes and Cut
+
+```
+cat /etc/passwd
+```
+
+```
+cat /etc/passwd | cut -d":" -f1
+```
+
+```
+cat /etc/passwd | cut -d":" -f1-3
+```
