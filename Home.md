@@ -97,7 +97,9 @@ grep "hello" testfile
 > **hello** world
 
 
-### Pipes and Cut
+### Piping
+
+The `|` is a pipe to redirect the output from one command into another
 
 ```
 cat /etc/passwd
