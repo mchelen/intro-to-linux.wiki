@@ -26,5 +26,10 @@ mkdir date +%F
 hacdc=100
 echo $hacdc
 ```
->100
+> 100
 
+```
+hacdc=$(date)
+echo $hacdc
+```
+> Wed Nov  2 20:17:40 EDT 2016
