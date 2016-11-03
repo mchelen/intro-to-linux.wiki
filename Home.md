@@ -88,6 +88,10 @@ cat testfile
 
 Search some content
 ```
-grep filename
+grep "blah" testfile
 ```
-
+(no output, search is blank)
+```
+grep "hello" testfile
+```
+> **hello** world
