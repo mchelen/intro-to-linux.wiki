@@ -33,3 +33,20 @@ hacdc=$(date)
 echo $hacdc
 ```
 > Wed Nov  2 20:17:40 EDT 2016
+
+
+```
+dateFormatted=$(date +%F)
+echo $dateFormatted
+```
+> 2016-11-02
+
+```
+mkdir $dateFormatted
+ls
+```
+> 2016-11-02
+
+
+
+
