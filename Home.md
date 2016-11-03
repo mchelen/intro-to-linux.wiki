@@ -12,7 +12,9 @@ date %F
 > date: invalid date ‘%F’
 (doesn't work)
 
-    date +%F
+```
+date +%F
+```
 format needs `+` prefix according to manual
 
 
