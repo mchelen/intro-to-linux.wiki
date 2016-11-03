@@ -59,5 +59,5 @@ ls
 > 2016-11-02
 
 read more:
-http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_04.html (command substitution)
-http://www.tldp.org/LDP/abs/html/commandsub.html
+ - http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_03_04.html (command substitution)
+ - http://www.tldp.org/LDP/abs/html/commandsub.html
