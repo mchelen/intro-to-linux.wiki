@@ -2,6 +2,7 @@
 ```
 man date
 ```
+opens manual page
 
 ```
 date %F
