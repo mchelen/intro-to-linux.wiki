@@ -113,3 +113,8 @@ Pipes `cat` to `cut` then separates the text by `:` and shows only first chunk
 cat /etc/passwd | cut -d":" -f1-3
 ```
 Shows first 3 chunks
+
+```
+cat /etc/passwd | cut -d":" -f1 | sort
+```
+
