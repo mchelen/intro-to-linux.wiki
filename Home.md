@@ -26,5 +26,5 @@ mkdir date +%F
 hacdc=100
 echo $hacdc
 ```
-`100`
+>100
 
