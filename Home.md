@@ -1,3 +1,6 @@
+## Date Command ##
+
+
 open manual page
 ```
 man date
@@ -14,3 +17,14 @@ format needs `+` prefix according to manual
 
 
 mkdir date +%F
+
+
+
+
+## Variables ##
+```
+hacdc=100
+echo $hacdc
+```
+`100`
+
