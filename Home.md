@@ -72,11 +72,10 @@ echo "hello world"
 > hello world
 
 #### \>
+Redirects output to file
 ```
 echo "hello world" > testfile
 ```
-Redirects output to file
-
 
 #### cat
 Displays content of a file
