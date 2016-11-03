@@ -64,20 +64,20 @@ read more:
 
 
 ### Common Commands ###
-#### echo
+#### `echo`
 Prints to screen
 ```
 echo "hello world"
 ```
 > hello world
 
-#### \>
+#### `>`
 Redirects output to file
 ```
 echo "hello world" > testfile
 ```
 
-#### cat
+#### `cat`
 Displays content of a file
 ```
 cat testfile
@@ -85,7 +85,7 @@ cat testfile
 > hello world
 
 ```
-grep
+`grep`
 ```
 Search some content
 ```
