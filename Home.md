@@ -1,6 +1,8 @@
 
 `man date`
+
 `date %F`
+
 `date: invalid date ‘%F’`
 (doesn't work)
 
